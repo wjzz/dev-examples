@@ -9,6 +9,6 @@
   "author": "Wojciech Jedynak <wjedynak@gmail.com>",
   "license": "ISC",
   "dependencies": {
-    "immutable": "^4.0.0-rc.12"
+    "immutable": "^4.3.8"
   }
 }
